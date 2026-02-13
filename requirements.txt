@@ -1,0 +1,12 @@
+# Maya MCP Server Requirements
+# Python 3.8+ required
+
+# MCP SDK - Official Model Context Protocol implementation
+mcp>=1.0.0
+
+# Optional: Testing dependencies
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+
+# Note: Maya Python modules (maya.cmds, maya.api.OpenMaya) 
+# are provided by Maya installation and cannot be pip installed

@@ -1,0 +1,17 @@
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Old versions
+older versions/
+
+# IDE
+.vscode/
+.DS_Store
+
