@@ -1,21 +1,4 @@
 #!/usr/bin/env python3
-"""
-Expanded Maya MCP Server
-Comprehensive Maya control with 30+ tools
-
-Includes:
-- Advanced primitives (torus, pyramid, pipe, etc.)
-- NURBS curves and surfaces
-- Mesh operations (extrude, bevel, smooth, boolean)
-- Materials and shading
-- Deformers (bend, twist, lattice)
-- Grouping and organization
-- Scene helpers
-
-Usage:
-    python expanded_mcp_server.py
-"""
-
 import asyncio
 import json
 import logging
