@@ -1,4 +1,4 @@
-# 📦 Maya MCP Server - Complete Installation Guide
+# Maya MCP Server - Complete Installation Guide
 
 ## Quick Navigation
 - [Express Install (2 minutes)](#express-install-2-minutes)
@@ -21,7 +21,7 @@ In Maya Script Editor (Python tab):
 ```python
 import maya.cmds as cmds
 cmds.commandPort(name="localhost:4434", sourceType="python", echoOutput=False)
-print("✓ Ready!")
+print("Ready!")
 ```
 
 ### Step 3: Configure Claude Desktop (30 seconds)
@@ -53,7 +53,7 @@ Quit and restart Claude Desktop (File → Exit)
 In Claude, try:
 > "Create a torus"
 
-**Done!** 🎉
+**Done!**
 
 ---
 
@@ -129,7 +129,7 @@ import maya.cmds as cmds
 
 def start_mcp():
     cmds.commandPort(name="localhost:4434", sourceType="python", echoOutput=False)
-    print("✓ MCP port ready")
+    print("MCP port ready")
 
 cmds.evalDeferred(start_mcp)
 ```
@@ -199,10 +199,10 @@ python tests/test_connection.py
 
 **Expected:**
 ```
-✓ Connected to Maya!
-✓ Test passed! Found X transforms
-✓ Created and deleted test object
-✓ All tests passed!
+Connected to Maya!
+Test passed! Found X transforms
+Created and deleted test object
+All tests passed!
 ```
 
 ### Test 2: Maya Check
@@ -223,13 +223,13 @@ In Claude Desktop:
 In Claude, try:
 ```
 You: "Create a sphere"
-Maya: Creates sphere ✓
+Maya: Creates sphere
 
 You: "Create a cube and scale it to [5, 5, 5]"  
-Maya: Creates and scales cube ✓
+Maya: Creates and scales cube
 
 You: "List all objects in the scene"
-Maya: Shows list ✓
+Maya: Shows list
 ```
 
 ---
@@ -436,11 +436,11 @@ cmds.commandPort(name="localhost:4434", close=True)
 
 ## Next Steps
 
-1. ✅ Installation complete
-2. 📖 Read `docs/QUICK_START.md`
-3. 🎨 Try `examples/example_prompts.md`
-4. 📚 Study `docs/TOOLS_REFERENCE.md`
-5. 🚀 Build something amazing!
+1. Installation complete
+2. Read `docs/QUICK_START.md`
+3. Try `examples/example_prompts.md`
+4. Study `docs/TOOLS_REFERENCE.md`
+5. Build something amazing!
 
 ---
 
@@ -452,6 +452,6 @@ cmds.commandPort(name="localhost:4434", close=True)
 
 ---
 
-**You're all set!** 🎉
+**You're all set!**
 
-Start creating 3D worlds with AI! 🎨✨
+Start creating 3D worlds with AI!

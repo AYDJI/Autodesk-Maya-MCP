@@ -1,6 +1,6 @@
 # Maya MCP Server
 
-🎨 **Control Autodesk Maya with AI through natural language**
+**Control Autodesk Maya with AI through natural language**
 
 A production-ready Model Context Protocol (MCP) server that enables AI assistants like Claude to control Autodesk Maya programmatically with 30+ comprehensive tools.
 
@@ -11,7 +11,7 @@ A production-ready Model Context Protocol (MCP) server that enables AI assistant
 
 ---
 
-## ✨ Features
+## Features
 
 - **30+ Maya Tools** - Comprehensive control over Maya's features
 - **No Maya Installation Required** - Uses Maya's built-in command port
@@ -21,17 +21,17 @@ A production-ready Model Context Protocol (MCP) server that enables AI assistant
 
 ### What You Can Do
 
-- ✅ Create any primitive shape (19 types)
-- ✅ Advanced mesh modeling (extrude, bevel, smooth, boolean)
-- ✅ Professional materials and lighting
-- ✅ Scene organization and hierarchy
-- ✅ Procedural generation (arrays, grids, patterns)
-- ✅ Animation keyframes
-- ✅ Deformers and non-destructive editing
+- **Create any primitive shape** (19 types)
+- **Advanced mesh modeling** (extrude, bevel, smooth, boolean)
+- **Professional materials and lighting**
+- **Scene organization and hierarchy**
+- **Procedural generation** (arrays, grids, patterns)
+- **Animation keyframes**
+- **Deformers and non-destructive editing**
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -53,7 +53,7 @@ In Maya Script Editor (Python tab):
 ```python
 import maya.cmds as cmds
 cmds.commandPort(name="localhost:4434", sourceType="python", echoOutput=False)
-print("✓ Maya ready for MCP!")
+print("Maya ready for MCP!")
 ```
 
 **3. Configure Claude Desktop:**
@@ -85,7 +85,7 @@ Edit config file:
 
 ---
 
-## 📚 Documentation
+## Documentation
 
 | Document | Description |
 |----------|-------------|
@@ -96,29 +96,29 @@ Edit config file:
 
 ---
 
-## 🎯 Example Usage
+## Example Usage
 
 ### Simple
 ```
 You: "Create a sphere"
-Maya: ✓ Creates sphere at origin
+Maya: Creates sphere at origin
 ```
 
 ### Intermediate
 ```
 You: "Create a cube, scale it to [10, 5, 10], bevel edges with 0.2 offset"
-Maya: ✓ Creates beveled box
+Maya: Creates beveled box
 ```
 
 ### Advanced
 ```
 You: "Build a castle with keep, 4 towers, walls with gate cutout, stone material"
-Maya: ✓ Creates complete castle scene
+Maya: Creates complete castle scene
 ```
 
 ---
 
-## 🛠️ Available Tools (30+)
+## Available Tools (30+)
 
 | Category | Tools |
 |----------|-------|
@@ -134,7 +134,7 @@ See [Tools Reference](docs/TOOLS_REFERENCE.md) for details.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 maya-mcp-server/
@@ -159,7 +159,7 @@ maya-mcp-server/
 
 ---
 
-## 🧪 Testing
+## Testing
 
 Test Maya connection:
 ```bash
@@ -168,7 +168,7 @@ python tests/test_connection.py
 
 ---
 
-## 🔧 Configuration
+## Configuration
 
 Environment variables:
 - `MAYA_HOST` - Maya hostname (default: localhost)
@@ -176,7 +176,7 @@ Environment variables:
 
 ---
 
-## 💡 Tips
+## Tips
 
 1. **Use descriptive names**: `tree_trunk` not `cube1`
 2. **Combine operations**: Do multiple things in one prompt
@@ -185,7 +185,7 @@ Environment variables:
 
 ---
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 **"Could not connect to Maya"**
 - Verify Maya is running
@@ -195,13 +195,13 @@ See [Troubleshooting Guide](docs/TROUBLESHOOTING.md)
 
 ---
 
-## 📝 License
+## License
 
 MIT License - Free to use and modify
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - Anthropic - Model Context Protocol
 - Autodesk - Maya Python API
@@ -209,10 +209,10 @@ MIT License - Free to use and modify
 
 ---
 
-## 🚀 Get Started
+## Get Started
 
 1. Read [Quick Start Guide](docs/QUICK_START.md)
 2. Try [Example Prompts](examples/example_prompts.md)
 3. Build something amazing!
 
-**Ready to build 3D worlds with AI?** 🎨✨
+**Ready to build 3D worlds with AI?**

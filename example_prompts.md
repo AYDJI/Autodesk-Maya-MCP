@@ -4,7 +4,7 @@ Try these prompts with Claude to explore Maya MCP capabilities!
 
 ---
 
-## 🎯 Getting Started
+## Getting Started
 
 ### Basic Shapes
 ```
@@ -28,7 +28,7 @@ Create a cylinder and scale it to [2, 5, 2]
 
 ---
 
-## 🏗️ Building Objects
+## Building Objects
 
 ### Simple Models
 ```
@@ -50,7 +50,7 @@ Build a gold sphere using aiStandardSurface with metalness 1.0, roughness 0.2
 
 ---
 
-## 🎨 Mesh Operations
+## Mesh Operations
 
 ### Beveling
 ```
@@ -84,7 +84,7 @@ Create a door by boolean subtracting a rectangle from a wall
 
 ---
 
-## 🏠 Complete Scenes
+## Complete Scenes
 
 ### Simple House
 ```
@@ -121,7 +121,7 @@ Build a medieval tower:
 
 ---
 
-## 🎭 Procedural Generation
+## Procedural Generation
 
 ### Arrays
 ```
@@ -152,7 +152,7 @@ Build Stonehenge: 16 vertical stones in circle, 8 horizontal caps on top
 
 ---
 
-## 🌳 Nature
+## Nature
 
 ### Tree
 ```
@@ -175,7 +175,7 @@ Make a rock:
 
 ---
 
-## 🚗 Vehicles
+## Vehicles
 
 ### Simple Car
 ```
@@ -191,7 +191,7 @@ Build a basic car:
 
 ---
 
-## 🏛️ Architecture
+## Architecture
 
 ### Column
 ```
@@ -216,7 +216,7 @@ Build an archway:
 
 ---
 
-## 💡 Lighting Scenes
+## Lighting Scenes
 
 ### Studio Lighting
 ```
@@ -238,7 +238,7 @@ Set up dramatic lighting:
 
 ---
 
-## 🎬 Animation
+## Animation
 
 ### Bouncing Ball
 ```
@@ -259,7 +259,7 @@ Animate rotation:
 
 ---
 
-## 🎨 Artistic
+## Artistic
 
 ### Abstract Sculpture
 ```
@@ -283,7 +283,7 @@ Build geometric pattern:
 
 ---
 
-## 🏗️ Complex Builds
+## Complex Builds
 
 ### Castle
 ```
@@ -311,7 +311,7 @@ Create a space station:
 
 ---
 
-## 💪 Challenge Prompts
+## Challenge Prompts
 
 Try these for practice:
 
@@ -331,7 +331,7 @@ Make a medieval marketplace with stalls, goods, and decorative elements
 
 ---
 
-## 🎓 Learning Path
+## Learning Path
 
 ### Beginner
 1. Create basic shapes
@@ -353,7 +353,7 @@ Make a medieval marketplace with stalls, goods, and decorative elements
 
 ---
 
-## 💡 Pro Tips
+## Pro Tips
 
 **Combine operations:**
 > Instead of separate prompts, do: "Create cube, scale [5,5,5], bevel 0.2, blue material"
@@ -369,6 +369,6 @@ Make a medieval marketplace with stalls, goods, and decorative elements
 
 ---
 
-**Happy creating!** 🎨✨
+**Happy creating!**
 
 See [Tools Reference](../docs/TOOLS_REFERENCE.md) for complete tool documentation.
