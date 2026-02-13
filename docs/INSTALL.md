@@ -11,6 +11,7 @@
 ## Express Install (2 Minutes)
 
 ### Step 1: Install Dependencies (30 seconds)
+
 ```bash
 cd maya-mcp-server
 pip install -r requirements.txt
